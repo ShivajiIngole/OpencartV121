@@ -1,0 +1,24 @@
+<suite name="Suite">
+
+<listeners>
+<listener class-name="Utilities.ExtentReportManager"/>
+</listeners>
+
+<groups>
+<run>
+	 <include name="Master" />
+	<!--<include name="Sanity"/>
+ 	<include name="Regression" />  -->
+<exclude name=""/>
+</run>
+</groups>
+
+<test name="OpenCart Test">
+<parameter name="browser" value="chrome"/>
+<!--  passing browser parameter to BaseClass ->Setup()  -->
+<classes>
+<class name="TestCases.TC001_RegistrationTest"/>
+<class name="TestCases.TC002_loginIntoAccountTest"/>
+</classes>
+</test>
+</suite>

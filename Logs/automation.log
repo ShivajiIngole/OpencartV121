@@ -1,0 +1,81 @@
+2025-09-10 12:49:24 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\master.xml
+
+2025-09-10 12:50:22 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\master.xml
+
+2025-09-10 12:50:34 INFO  TC001_RegistrationTest:20 - ***** Starting TC001_RegistrationTest *******
+2025-09-10 12:50:37 INFO  TC001_RegistrationTest:25 - ***** Clicking on My account link*******
+2025-09-10 12:50:40 INFO  TC001_RegistrationTest:28 - ***** Clicking on Registration link *******
+2025-09-10 12:50:40 INFO  TC001_RegistrationTest:30 - ***** Entering Customer details *******
+2025-09-10 12:50:49 INFO  TC001_RegistrationTest:43 - ******** Validating expected message ******
+2025-09-10 12:50:49 INFO  TC001_RegistrationTest:62 - Finished TC001_RegistrationTest
+2025-09-10 12:50:53 INFO  TC002_loginIntoAccountTest:16 - ***** Starting loginIntoAccountTest *******
+2025-09-10 12:50:55 INFO  TC002_loginIntoAccountTest:28 - ******** Validating expected message ******
+2025-09-10 12:50:55 INFO  TC002_loginIntoAccountTest:43 - Finished TC002_loginIntoAccountTest
+2025-09-10 12:53:28 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\master.xml
+
+2025-09-10 12:53:34 INFO  TC001_RegistrationTest:20 - ***** Starting TC001_RegistrationTest *******
+2025-09-10 12:53:38 INFO  TC001_RegistrationTest:25 - ***** Clicking on My account link*******
+2025-09-10 12:53:40 INFO  TC001_RegistrationTest:28 - ***** Clicking on Registration link *******
+2025-09-10 12:53:40 INFO  TC001_RegistrationTest:30 - ***** Entering Customer details *******
+2025-09-10 12:53:49 INFO  TC001_RegistrationTest:43 - ******** Validating expected message ******
+2025-09-10 12:53:49 INFO  TC001_RegistrationTest:62 - Finished TC001_RegistrationTest
+2025-09-10 12:53:54 INFO  TC002_loginIntoAccountTest:16 - ***** Starting loginIntoAccountTest *******
+2025-09-10 12:53:56 INFO  TC002_loginIntoAccountTest:28 - ******** Validating expected message ******
+2025-09-10 12:53:56 INFO  TC002_loginIntoAccountTest:43 - Finished TC002_loginIntoAccountTest
+2025-09-10 13:22:19 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\grid-docker.xml
+
+2025-09-10 13:22:26 INFO  TC001_RegistrationTest:20 - ***** Starting TC001_RegistrationTest *******
+2025-09-10 13:22:29 INFO  TC001_RegistrationTest:25 - ***** Clicking on My account link*******
+2025-09-10 13:22:31 INFO  TC001_RegistrationTest:28 - ***** Clicking on Registration link *******
+2025-09-10 13:22:31 INFO  TC001_RegistrationTest:30 - ***** Entering Customer details *******
+2025-09-10 13:22:40 INFO  TC001_RegistrationTest:43 - ******** Validating expected message ******
+2025-09-10 13:22:40 INFO  TC001_RegistrationTest:62 - Finished TC001_RegistrationTest
+2025-09-10 13:22:45 INFO  TC002_loginIntoAccountTest:16 - ***** Starting loginIntoAccountTest *******
+2025-09-10 13:22:47 INFO  TC002_loginIntoAccountTest:28 - ******** Validating expected message ******
+2025-09-10 13:22:47 INFO  TC002_loginIntoAccountTest:43 - Finished TC002_loginIntoAccountTest
+2025-09-10 13:25:23 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\grid-docker.xml
+
+2025-09-10 13:25:33 INFO  TC001_RegistrationTest:20 - ***** Starting TC001_RegistrationTest *******
+2025-09-10 13:25:36 INFO  TC001_RegistrationTest:25 - ***** Clicking on My account link*******
+2025-09-10 13:25:39 INFO  TC001_RegistrationTest:28 - ***** Clicking on Registration link *******
+2025-09-10 13:25:39 INFO  TC001_RegistrationTest:30 - ***** Entering Customer details *******
+2025-09-10 13:25:47 INFO  TC001_RegistrationTest:43 - ******** Validating expected message ******
+2025-09-10 13:25:47 INFO  TC001_RegistrationTest:62 - Finished TC001_RegistrationTest
+2025-09-10 13:25:56 INFO  TC002_loginIntoAccountTest:16 - ***** Starting loginIntoAccountTest *******
+2025-09-10 13:25:59 INFO  TC002_loginIntoAccountTest:28 - ******** Validating expected message ******
+2025-09-10 13:25:59 INFO  TC002_loginIntoAccountTest:43 - Finished TC002_loginIntoAccountTest
+2025-09-10 13:32:00 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\grid-docker.xml
+
+2025-09-10 13:32:10 INFO  TC001_RegistrationTest:20 - ***** Starting TC001_RegistrationTest *******
+2025-09-10 13:32:13 INFO  TC001_RegistrationTest:25 - ***** Clicking on My account link*******
+2025-09-10 13:32:15 INFO  TC001_RegistrationTest:28 - ***** Clicking on Registration link *******
+2025-09-10 13:32:15 INFO  TC001_RegistrationTest:30 - ***** Entering Customer details *******
+2025-09-10 13:32:24 INFO  TC001_RegistrationTest:43 - ******** Validating expected message ******
+2025-09-10 13:32:24 INFO  TC001_RegistrationTest:62 - Finished TC001_RegistrationTest
+2025-09-10 13:32:36 INFO  TC002_loginIntoAccountTest:16 - ***** Starting loginIntoAccountTest *******
+2025-09-10 13:32:39 INFO  TC002_loginIntoAccountTest:28 - ******** Validating expected message ******
+2025-09-10 13:32:39 INFO  TC002_loginIntoAccountTest:43 - Finished TC002_loginIntoAccountTest
+2025-09-10 14:57:24 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\grid-docker.xml
+
+2025-09-10 14:58:51 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\grid-docker.xml
+
+2025-09-10 15:04:49 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\master.xml
+
+2025-09-10 15:08:15 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\grid-docker.xml
+
+2025-09-10 15:11:11 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\grid-docker.xml
+
+2025-09-10 15:12:39 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\grid-docker.xml
+

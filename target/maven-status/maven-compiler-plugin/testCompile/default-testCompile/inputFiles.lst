@@ -1,0 +1,16 @@
+C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\src\test\java\PageObjects\BasePage.java
+C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\src\test\java\PageObjects\HomePage.java
+C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\src\test\java\PageObjects\LoginPage.java
+C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\src\test\java\PageObjects\MyAccountPage.java
+C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\src\test\java\PageObjects\MyCart.java
+C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\src\test\java\PageObjects\ProductCatalog.java
+C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\src\test\java\PageObjects\RegistrationPage.java
+C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\src\test\java\TestBase\BaseClass.java
+C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\src\test\java\TestBase\BaseTest.java
+C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\src\test\java\TestCases\StandAloneTests.java
+C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\src\test\java\TestCases\TC001_RegistrationTest.java
+C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\src\test\java\TestCases\TC002_loginIntoAccountTest.java
+C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\src\test\java\TestCases\TC003_LoginDDT.java
+C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\src\test\java\Utilities\DataProviders.java
+C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\src\test\java\Utilities\ExcelUtility.java
+C:\Users\Shree\eclipse-workspace\SeleniumFrameworkDesign\src\test\java\Utilities\ExtentReportManager.java
