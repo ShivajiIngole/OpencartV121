@@ -39,7 +39,7 @@ public class TC001_RegistrationTest extends BaseClass {
 		Thread.sleep(2000);
 		rp.clickSubmit();
 		Thread.sleep(2000);
-		
+		//hello
 		logger.info("******** Validating expected message ******");
 		String confmsg = rp.getConfirmationMessage();
 		if(confmsg.equals("Your Account Has Been Created!")) {
