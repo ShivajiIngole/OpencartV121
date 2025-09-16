@@ -8,13 +8,6 @@
     <parameter name="os" value="Windows"/>
     <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="TestCases.TC001_RegistrationTest">
-        <methods>
-          <include name="setup"/>
-          <include name="Verify_Acoount_Registration"/>
-          <include name="tearDown"/>
-        </methods>
-      </class> <!-- TestCases.TC001_RegistrationTest -->
       <class name="TestCases.TC002_loginIntoAccountTest">
         <methods>
           <include name="setup"/>
@@ -22,6 +15,13 @@
           <include name="tearDown"/>
         </methods>
       </class> <!-- TestCases.TC002_loginIntoAccountTest -->
+      <class name="TestCases.TC001_RegistrationTest">
+        <methods>
+          <include name="setup"/>
+          <include name="Verify_Acoount_Registration"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- TestCases.TC001_RegistrationTest -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->
